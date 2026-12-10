@@ -2,7 +2,7 @@
 
 ---
 
-IT Student
+IT Student/Reorientation | Code & Vibecode
 
 ---
 
@@ -18,5 +18,5 @@ IT Student
 
 ## Links & Contact
 
-* X: [X](https://x.com/BdndneEldms)
+* X: [vyv](https://x.com/BdndneEldms)
 * Telegram: `@j6f3i`
