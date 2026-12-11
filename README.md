@@ -11,7 +11,6 @@ IT Student/Reorientation | Code & Vibecode
 * Python 
 * Rust
 * GO
-* Bea
 
 
 ---
