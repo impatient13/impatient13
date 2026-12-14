@@ -2,7 +2,7 @@
 
 ---
 
-IT Student/Reorientation | Code & Vibecode
+IT Student/Reorientation | Dev & Vibecode
 
 ---
 
