@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="https://i.imgur.com/fVq7EVm.jpeg" alt="vyv & fmùs banner" width="100%" />
-</p>
+<div align="center">
+  <img src="https://i.imgur.com/fVq7EVm.jpeg" alt="vyv & fmùs banner" width="650" height="150" />
+</div>
 
 # vyv & fmùs
 
