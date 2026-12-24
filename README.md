@@ -2,7 +2,7 @@
   <img src="https://i.imgur.com/fVq7EVm.jpeg" alt="vyv & fmùs banner" width="460" />
 </p>
 
-# vyv 
+# vyv & fmùs
 
 IT Student / Reorientation | Dev & Vibecode
 
